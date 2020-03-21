@@ -1,1 +1,1 @@
-Welcome to the wini wiki!
+[Preface](preface)
