@@ -34,7 +34,7 @@ perl wini.pm --version
 
 See response message such as 'wini.pm Version 0 rel. 191213', and confirm the version number/release ID of wini.pm.
 
-# start-up
+# Start-up
 
 From here, we will work on the command line.
 
