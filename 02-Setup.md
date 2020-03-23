@@ -1,6 +1,6 @@
 # Environmental construction
 
-WINI documents are to be converted to HTML5 in the end. At present, the only tool for that conversion is wini.pm, which I have created so far.
+WINI documents are to be converted to HTML5 in the end. At present, the only tool to fulfill this purpose is wini.pm, which I have created so far.
 
 In other words, building a WINI environment means installing a text editor and wini.pm. However, a text editor should usually already have the bare minimum (such as a "notepad"). So, at its simplest, building the WINI environment is the installation of wini.pm.
 
@@ -8,11 +8,11 @@ The product wini.pm is published on github with MIT license. Anyone can download
 
 Perl interpreter is required to use WINI because wini.pm is a script written in Perl.
 
-## Checking perl: Unix-like OS
+## Perl and Unix-like OS
 
 Most so-called UNIX-like OS such as linux, FreeBSD and MacOS support Perl from the beginning. This makes the WINI super easy to set up. Just get a single file (wini.pm) and throw it into the appropriate directory. That's all it takes to use the WINI.
 
-## Confirmation of Perl: MS-Windows
+## Perl and MS-Windows
 
 In the case of windows, it is necessary to install Perl first. 
 
