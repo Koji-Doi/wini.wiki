@@ -8,7 +8,7 @@ However, when you want to revise a paragraph, you should always put at least one
 
 Tags in HTML5 can be inserted freely.
 
-The <>{}[]&|) should not be written in outside of HTML5 tags. Other half-width symbols (such as # and!) can be written in the middle of a line, but they should not be placed at the beginning of the line. These are "markup characters" and have a special way of being written. For now, you can write them with a numeric character reference or a character entity reference (The correct way to write them is explained later). If you are a bit of HTML or CGI tinkerer, you've probably experienced to type "&lt;" for the meaning of '<'. That's an example of a character entity reference.
+The symbols, "<", ">", "{", "}", "[", "]", "&", and "|", should not be written in outside of HTML5 tags. Other symbols (such as "#" and "!") can be written in the middle of a line, but they should not be placed at the beginning of the line. These are "markup characters" and have a special way of being written. For now, you can write them with a numeric character reference or a character entity reference (The correct way to write them is explained later). If you are a bit of HTML or CGI tinkerer, you've probably experienced to type "&lt;" for the meaning of '<'. That's an example of a character entity reference.
 
 After typing, save the text as a UTF-8 plain text file. You can use any file name, but if you use .wini extension like abc.wini, it will be easier to work on later.
 
