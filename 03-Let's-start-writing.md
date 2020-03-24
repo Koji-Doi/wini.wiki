@@ -18,6 +18,7 @@ The second sentence of the first paragraph.
 
 The first sentence of the second paragraph.
 
+WINI text is a kind of plain text basically, while some symbols, such as '&lt;', cannot be typed as is. 
 ```
 
 Let's save this text as a plain text named 'abc.wini'. 
