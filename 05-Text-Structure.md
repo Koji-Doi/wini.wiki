@@ -5,9 +5,9 @@
 A line with a sentence beginning with '!' is a "heading".  Texts starting with a single exclamation mark are  "main headings". The number of exclamation marks corresponds to numbers in  <h?> tag.
 
 ```
-! main headline
-!! middle heading
-!!! Sub heading.
+! Large heading
+!! Medium heading
+!!! Small heading
 ```
 
 If a half-width alphanumeric character string is put after `#` immediately after the headline markup character `!`, the string becomes the class of the headline. Similarly, if a half-width alphanumeric character string is placed after `.`, the character string is the ID of the heading. No space should be put in anywhere. If you put in a space, everything after that will be treated as a heading title.
