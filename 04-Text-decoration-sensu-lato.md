@@ -29,7 +29,7 @@ The following is a list of macros that can be used to modify characters. For you
 <tr><th>{{/&#x7c;italic text}} </th></tr>
 <tr><th rowspan="2">underline </th><th>{{u&#x7c;underline}} </th><td rowspan="2">&lt;u>underline&lt;/u> </td><td rowspan="2">&lt;u>underline&lt;/u> </td><td rowspan="2">&lt;span style="border-bottom: solid 1px;">underline&lt;/span> </td></tr>
 <tr><th>{{_&#x7c;underline}} </th></tr>
-<tr><th rowspan="2">strike </th><th>{{s&#x7c;strike}} </th><td rowspan="2">&lt;s>strike&lt;/s> </td><td rowspan="2">&#x7e;&#x7e;strike&#x7e;&#x7e;~~ </td><td rowspan="2">&lt;span style="text-decoration: line-through;">strike&lt;/span> </td></tr>
+<tr><th rowspan="2">strike </th><th>{{s&#x7c;strike}} </th><td rowspan="2">&lt;s>strike&lt;/s> </td><td rowspan="2">&#x7e;&#x7e;strike&#x7e;&#x7e; </td><td rowspan="2">&lt;span style="text-decoration: line-through;">strike&lt;/span> </td></tr>
 <tr><th>{{-&#x7c;strike}} </th></tr>
 <tr><th colspan="5" style="text-align:center;border-right:solid 0px;border-left:solid 0px;">Semantics </th></tr>
 <tr><th>Function </th><th>WINI </th><th>wiki </th><th>markdown </th><th>HTML5 </th></tr>
