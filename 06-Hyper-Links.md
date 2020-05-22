@@ -1,6 +1,9 @@
+# Hyper links
 Hyperlinks to other texts are probably the most fundamental feature of "hypertext" HTML.
 
 I've made it possible for WINI to write this in a very simple format.
+
+## Basic syntax
 
 ```
 [http://example.com]
