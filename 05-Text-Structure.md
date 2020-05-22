@@ -36,7 +36,7 @@ is translated as `<h1 class="wini articletitle mx-auto" id="id2">Article Title</
 
 Lines with a sentence beginning with `#` are treated as a numbered list. Similarly, lines with `*` at the beginning of a sentence are treated as an unnumbered list. Lines beginning with `:` and lines beginning with `;` are paired together to form a "definition list". These correspond to  `<ol>... </ol>`, `<ul>... </ul>`, `<dl>... </dl>`, respectively.
 
-Note that you can also express nested bullets by stacking the symbols.
+Note that you can also express nested lists by stacking the symbols.
 
 ```
 # Numbered list item 1.
