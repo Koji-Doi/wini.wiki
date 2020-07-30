@@ -7,7 +7,7 @@ Also, if you put text in two hats followed by braces, such as `^^{abc}`, that te
 ```
 The chemical formula for water is H__2O.
 
-The area of a square of 10 cm per side is 100 cm^^^2.
+The area of a square of 10 cm per side is 100 cm^^2.
 
 Uranium 235 (^^{235}U) is one of the isotopes of uranium.
 ```
